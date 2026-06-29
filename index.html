@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surman Code Hub - Tech Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="tech-bg-container">
+        <div class="tech-grid"></div>
+        <div class="glow-lines">
+            <div class="line l1"></div>
+            <div class="line l2"></div>
+            <div class="line l3"></div>
+        </div>
+    </div>
+
+    <header class="brand-header">
+        <h1 id="filmy-title">Surman Code Hub</h1>
+        <p class="filmy-founder">FOUNDER & CEO | LEAD DEVELOPER VISHAL KUMAR</p>
+        <div class="filmy-est">Est. 2026</div>
+    </header>
+
+    <div class="scene">
+        <div class="cube" id="formCube">
+            
+            <div class="cube-face face-front">
+                <h2>Welcome Back, Chief</h2>
+                <form onsubmit="event.preventDefault();">
+                    <div class="input-box">
+                        <i class="fa-solid fa-user"></i>
+                        <input type="text" required placeholder="Username or Email">
+                    </div>
+                    <div class="input-box">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" required placeholder="Password">
+                    </div>
+                    <button class="btn btn-login" id="loginBtn">Authorize Login</button>
+                </form>
+                <p class="toggle-text">New to the Hub? <span onclick="rotateToSignup()">Go to Signup Portal</span></p>
+            </div>
+
+            <div class="cube-face face-back">
+                <h2>Expand Network</h2>
+                <form onsubmit="event.preventDefault();">
+                    <div class="input-box custom-depth-1">
+                        <i class="fa-solid fa-signature"></i>
+                        <input type="text" required placeholder="Full Name">
+                    </div>
+                    <div class="input-box custom-depth-2">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="email" required placeholder="Developer Email">
+                    </div>
+                    <div class="input-box custom-depth-3">
+                        <i class="fa-solid fa-key"></i>
+                        <input type="password" required placeholder="Secure Password">
+                    </div>
+                    <button class="btn btn-signup custom-depth-4" id="signupBtn">Create Account</button>
+                </form>
+                <p class="toggle-text">Already registered? <span onclick="rotateToLogin()">Back to Login</span></p>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
